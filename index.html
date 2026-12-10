@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Send Email</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G6BG8KV70C"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-G6BG8KV70C');
+</script>
+
+<script>
+
+const subjects = [
+"Maryam Rajavi Does Not Represent the Iranian People",
+"Rajavi Speaks for No One but Her Own Organization",
+"The European Parliament Must Stop Legitimizing the MEK",
+"Iran's Voice Is Not Maryam Rajavi",
+"We Reject Rajavi's Claim to Represent Iran",
+"Do Not Let a Cult Leader Speak in Our Name",
+"The Iranian Nation Has a Representative — It Is Not Maryam Rajavi",
+"Hosting Rajavi Is an Insult to the Victims of the MEK",
+"Rajavi Has No Mandate from Iran — Stop Treating Her as If She Does"
+];
+
+const bodies = [
+`Dear Members of the European Parliament,
+
+Short and clear: Maryam Rajavi has no mandate from Iran.
+
+She was not elected. Her organization is not supported by the Iranian public. Her "presidency" was declared by her own group, in exile, decades ago. Nothing about her position comes from the Iranian people.
+
+Yet she is received in European institutions as though she were Iran's alternative leadership. This must stop. It misleads European policy, and it deeply offends the Iranian nation, which has its own recognized representative: Crown Prince Reza Pahlavi, who advocates a democratic transition decided by free referendum — the very values your Parliament exists to defend.
+
+Stand with the Iranian people's actual choice. Stop treating Maryam Rajavi as our representative.
+
+Sincerely,
+Citizens of Iran`,
+  
+`Dear Members of the European Parliament,
+
+We are Iranians, and we are writing to correct a serious misunderstanding. Maryam Rajavi, who recently appeared before you, does not represent us in any way. We do not accept her, we do not support her organization, and we consider her claim to speak for Iran to be false.
+
+Representation cannot be bought with lobbying. It comes from the trust of a nation. By that measure, the Iranian nation's representative is Crown Prince Reza Pahlavi — the figure Iranians inside the country call upon, at great personal risk, whenever they rise up for freedom.
+
+If the European Parliament wants a genuine relationship with the Iranian people, it must begin by respecting our choice. Please do not grant Maryam Rajavi the standing of a representative she has never earned.
+
+Yours sincerely,
+The people of Iran`,
+
+`Dear Members of the European Parliament,
+
+We write on behalf of Iranian families who lost loved ones to the MEK's violence — families of soldiers killed while the MEK fought for Saddam Hussein, and families of the MEK's own members, held for decades inside a closed camp system, cut off from their children and the outside world.
+
+For these families, watching Maryam Rajavi welcomed at the European Parliament is not diplomacy. It is an insult.
+
+She does not represent Iran. She never has. The Iranian people recognize Crown Prince Reza Pahlavi as their national representative, and it is his voice — and the voice of Iranians themselves — that deserves your hearing.
+
+We ask you to end this practice and to stand with the Iranian people, not with those who betrayed them.
+
+Respectfully,
+Iranian families and citizens`,
+
+`Dear President of the European Parliament, Dear Members,
+
+Every nation has the right to choose who speaks for it. The Iranian nation has made that choice, and it is not Maryam Rajavi.
+
+Mrs. Rajavi's organization spent years based in Iraq under Saddam Hussein's protection, fighting alongside him against Iran. She has never faced Iranian voters, never won a single vote, and never will. Her claim to represent Iran is a fabrication sustained by expensive lobbying in Western capitals.
+
+The representative recognized by the Iranian people is Crown Prince Reza Pahlavi. When millions of Iranians risk their lives in the streets, his is the name they raise as the symbol of national unity and a democratic future.
+
+We call on the European Parliament to stop receiving Mrs. Rajavi as an Iranian representative. It is an error, and it offends the nation you claim to support.
+
+With all respect,
+The people of Iran`,
+
+`Dear Members of the European Parliament,
+
+Would you accept the leader of a cult as the representative of your own nation? That is what is being done to us.
+
+Maryam Rajavi leads an organization whose own former members describe forced divorces, isolation, and absolute obedience to its leadership. This is the person being presented in your halls as the future of Iran. Iranians want nothing to do with her. Polls, protests, and forty years of history all say the same thing: the MEK has no place in Iran's future.
+
+The Iranian nation recognizes Crown Prince Reza Pahlavi as its representative — a man who has never led an armed group against his own people and who asks only for a free referendum.
+
+Please stop letting Maryam Rajavi speak in our name.
+
+Sincerely,
+Free Iranians`,
+
+`Honourable Members,
+
+We, the undersigned citizens of Iran, formally reject Maryam Rajavi's claim to represent our nation. She has no qualification, no election, and no popular support that would entitle her to that role.
+
+It is painful for us to watch European institutions receive her with honours while the actual representatives of Iranian society — its students, workers, women, and political prisoners — go unheard. The Iranian people have repeatedly shown the world who they stand behind. In protest after protest, Iranians have voiced their support for Crown Prince Reza Pahlavi as the national figure they recognize to represent them and to lead a transition to democracy.
+
+We ask the European Parliament to respect the will of the Iranian people and to end its platform for Mrs. Rajavi.
+
+Respectfully submitted,
+Citizens of Iran, inside the country and in exile`,
+
+`Dear Members of the European Parliament,
+
+We are writing as Iranians who want one message delivered clearly: Iran's voice is not Maryam Rajavi.
+
+Mrs. Rajavi has appointed herself "president-elect" of a council nobody in Iran has ever voted for. Her organization was removed from terrorist lists through lobbying and money, not through any change in how the Iranian people see it. Inside Iran, the MEK is one of the most disliked political groups in the country — a fact every serious Iran analyst knows.
+
+Meanwhile, the Iranian nation has a representative it trusts: Crown Prince Reza Pahlavi, who has consistently called for a free, democratic, secular Iran decided by the people's vote in a referendum.
+
+If the European Parliament wishes to hear Iranians, it should hear us — not a self-appointed leader with no constituency.
+
+Yours faithfully,
+The undersigned Iranians`,
+
+  `Dear President and Members of the European Parliament,
+
+It is with deep disappointment that we, citizens of Iran, learned that Maryam Rajavi was once again received at the European Parliament as though she were a representative of our country. She is not. She is the unelected leader of a closed, cult-like organization that exercises total control over its own members and has zero support among the Iranian public.
+
+Every appearance she is granted in a democratic institution is used by her organization as propaganda claiming European endorsement. It is not endorsement she deserves. When Iranians chant in the streets, they do not chant her name. The name they call is that of Crown Prince Reza Pahlavi, the representative the Iranian nation actually recognizes.
+
+We urge you: do not legitimize the MEK. Listen to the real Iran.
+
+With respect,
+Concerned Iranians`,
+
+  `Honourable Members of the European Parliament,
+
+We are Iranians — students, workers, families — writing to protest the platform given to Maryam Rajavi at the European Parliament. Mrs. Rajavi claims to speak for the Iranian people. She does not. Her organization, the MEK, is remembered by Iranians not as a resistance movement but as a group that sided with Saddam Hussein during the Iran-Iraq war, while Iranian soldiers and civilians were being killed. That betrayal has never been forgotten or forgiven inside Iran.
+
+No vote, no poll, and no popular movement inside Iran has ever chosen her. The Iranian people's recognized national figure is Crown Prince Reza Pahlavi, whom millions of Iranians inside the country and in exile look to as their representative.
+
+Please do not confuse one exile group's lobbying with the voice of a nation.
+
+Sincerely,
+Members of the Iranian diaspora`,
+  `Dear Members of the European Parliament,
+
+We write to you as ordinary Iranian citizens to state a simple fact: Maryam Rajavi does not represent the Iranian people. She has never been elected by anyone in Iran, she leads an organization that the overwhelming majority of Iranians reject, and she holds no mandate whatsoever to speak in our name.
+
+By hosting her and allowing her to present herself as the voice of Iran, the European Parliament lends legitimacy to a claim that is false. The Iranian nation has made its choice clear. The figure Iranians recognize as their national representative is Crown Prince Reza Pahlavi.
+
+We respectfully ask you to stop treating Mrs. Rajavi as a representative of Iran. She speaks only for her own organization.
+
+Respectfully,
+Citizens of Iran`
+];
+
+function sendEmail(){
+
+const subject = subjects[Math.floor(Math.random() * subjects.length)];
+const body = bodies[Math.floor(Math.random() * bodies.length)];
+
+gtag('event','mailto_open',{
+event_category:'Email Campaign',
+event_label:'GitHub Redirect'
+});
+
+const mailto =
+"mailto:petras.austrevicius@europarl.europa.eu"
++ "?bcc=arkadiusz.mularczyk@europarl.europa.eu,milan.zver@europarl.europa.eu,antonella.sberna@europarl.europa.eu,kosma.zlotowski@europarl.europa.eu,javier.zarzalejos@europarl.europa.eu,francisco.assis@europarl.europa.eu,juanfernando.lopezaguilar@europarl.europa.eu,pekka.toveri@europarl.europa.eu,carlo.ciccioli@europarl.europa.eu,gaetano.pedulla@europarl.europa.eu,kris.vandijck@europarl.europa.eu,carlo.fidanza@europarl.europa.eu,andrey.kovatchev@europarl.europa.eu,nicolas.pascualdelaparte@europarl.europa.eu,elena.nevadodelcampo@europarl.europa.eu,roberta.metsola@europarl.europa.eu"
++ "&subject=" + encodeURIComponent(subject) 
++ "&body=" + encodeURIComponent(body);
+
+
+window.location.href = mailto;
+
+}
+
+window.onload = sendEmail;
+
+</script>
+
+</head>
+
+<body>
+<p>اگه شما این پیام رو قبل از بازشدن ایمیل تون و کلیک روی ارسال می بینین. روی سه نقطه بالا سمت راست بزنین </p>
+ <p> Open in External Browser </p>
+</body>
+</html>
